@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "format": "glb",
+  "bytes": 52465756,
+  "sha256": "34b61ffdd3e88ebec2832ccd5cf067d79afad0ac249e53fe9593885261c2c04b",
+  "parts": [
+    {
+      "file": "dongqu-34b61ffdd3e8-01.bin",
+      "bytes": 8388608
+    },
+    {
+      "file": "dongqu-34b61ffdd3e8-02.bin",
+      "bytes": 8388608
+    },
+    {
+      "file": "dongqu-34b61ffdd3e8-03.bin",
+      "bytes": 8388608
+    },
+    {
+      "file": "dongqu-34b61ffdd3e8-04.bin",
+      "bytes": 8388608
+    },
+    {
+      "file": "dongqu-34b61ffdd3e8-05.bin",
+      "bytes": 8388608
+    },
+    {
+      "file": "dongqu-34b61ffdd3e8-06.bin",
+      "bytes": 8388608
+    },
+    {
+      "file": "dongqu-34b61ffdd3e8-07.bin",
+      "bytes": 2134108
+    }
+  ]
+}

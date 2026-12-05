@@ -3,3 +3,5 @@
 #controlSurface{position:absolute;inset:0;z-index:2;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}.viewer:not(.three) #controlSurface{display:none}.zoomTools{position:absolute;right:16px;top:16px;z-index:5;display:grid;gap:6px}.zoomTools button{height:48px;width:48px;border:0;border-radius:5px;background:#f8faf3ed;color:#214b3b;font-size:25px;touch-action:manipulation}.toolbar,.corner{z-index:4}#loading,#error{z-index:6}#preview{touch-action:none;-webkit-user-select:none;user-select:none;cursor:grab}
 
 .toolbar{flex-wrap:wrap}.tools{margin-left:auto}.zoomTools button:focus-visible,#controlSurface:focus-visible{outline:3px solid #dbae56;outline-offset:-3px}
+
+.viewerSettings{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 14px;font-size:14px}.viewerSettings label{display:flex;align-items:center;gap:10px}.viewerSettings select{font:inherit;padding:9px;border:1px solid #b9c9bd;border-radius:5px;background:white;color:#214b3b}.viewerSettings span{color:#748174;font-size:12px}#retryLoad{display:block;margin-top:12px;border:0;background:#214b3b;color:white;border-radius:4px;font:inherit;padding:10px 18px}
